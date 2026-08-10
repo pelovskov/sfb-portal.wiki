@@ -1,6 +1,6 @@
-## Welcome to the sfb-portal wiki!
+## Velkommen til Syd for Banen-portal wiki!
 
-<img width="912" height="793" alt="image" src="https://github.com/user-attachments/assets/34f5ef22-6e10-4c77-98ab-54d7faf1e1f9" />
+<img width="800"  alt="image" src="https://github.com/user-attachments/assets/34f5ef22-6e10-4c77-98ab-54d7faf1e1f9" />
 
 
 ### Hvad sker der her?
