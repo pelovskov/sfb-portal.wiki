@@ -7,5 +7,5 @@
 ### Hvad sker der her?
 I denne wiki er der en fuld forklaring hvad portalen egentlig er. Der vil også være forklaringer om hvordan den kan/skal vedligeholdes. Dokumentationen er beregnet for nuværende og fremtidige redaktører og bidragydere.
 
-Peter Ottesen & Poul Erik Løvskov - august 2026
+**Peter Ottesen & Poul Erik Løvskov - august 2026**
 
