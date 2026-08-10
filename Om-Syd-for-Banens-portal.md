@@ -12,3 +12,6 @@ Portalen fungerer som et digitalt opslagsværk og et oplevelsesrum med mange for
 - **Digitale værktøjer:** Interaktive flipbooks, emnebaserede rapporter og AI-chatbots, der hjælper brugerne med at gå på opdagelse i arkiverne.
 
 Gennem moderne digitale løsninger og åbne ressourcer understøtter portalen både undervisning, lokal forskning og personlig opdagelseslyst for alle, der interesserer sig for Roskildes historie og fremtid.
+
+### Vigtigt
+I selve portalen findes nogle af ressourcerne. Artikler, nogle billeder ol. Det meste af hvad du kan finde i portalen, ligger måske andre steder. Det kan være nogle af vores egne ressourcer, men det kan også være links til andres ressourcer og tjenester. Derfor kan du komme ud for links der ikke virker mere. Vi prøver at rydde op, men i denne digitale tidsalder går det størks.
