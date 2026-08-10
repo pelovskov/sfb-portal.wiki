@@ -4,4 +4,11 @@ Selve den tekniske platform for portalen er Wordpress. Et af de mest udbredte CM
 Vores installation ligger på et webhotel sammen med vores billedgalleri og diverse seludviklede webapps. Detaljer om adgang - brugernavne - betaling ol. findes i en lukket kuvert hos foreningens bestyrelse. Den slags egner sig ikke rigtig til at ligge på nettet.
 
 ---
-sdf
+### Setup
+Vores setup er meget simpelt. Vi prioriterer stabilitet frem for smarte features. Det er en standardinstallation med Gutenberg thema. Det er standard, som vil virke mange år endnu. Wordpress er bygget op med forskellige indholdstyper. Posts og Pages (indlæg og sider).
+
+- Posts - langt de meste af vores indhold er skrevet som posts/indlæg. Det giver mulighed for noget automatik. Det er muligt at have en funktion som viser de seneste indlæg. Således at det nyeste indlæg vises øverst. Det er også muligt at filtrere på kategorier og tags. Det er en helt almindelig Wordpress praksis.
+- Sider - dem hruger vi til at lave præsentation af forskellige emner og artikler som bruges i specielle enledninger. Det er svært for en bruger at se forskel på et indlæg og en side. Det betyder ikke så meget.
+
+## Forsiden
+dd
